@@ -1,0 +1,3 @@
+- R&D for finetuning methods
+- choose and list models
+- creating dataset
